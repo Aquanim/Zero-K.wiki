@@ -6,7 +6,7 @@
 * Urchin and Ultimatum also have sonar equal to their vision range.
 * Vulture has sonar equal to its jamming radius (700).
 * Commanders have 300 sonar and 500 sight range. This is likely to get fixed for consistency's sake later.
-* Other units and structures do (or should) not have sonar. Notably this includes Gauss, Aspis and Eraser.
+* Other units and structures do not (or should not) have sonar. Notably this includes Gauss, Aspis and Eraser.
 * Sonar Station has been owled and will later be removed.
 
 In principle, being underwater is a lot like radar jamming, except that you are also invisible to non-Urchin structures.
