@@ -19,7 +19,7 @@ Ship Factory has been substantially reworked. I've also taken the opportunity to
 Mariner is mostly unchanged.
 
 ### Scout
-Skeeter is renamed to Cutter. Otherwise it is mostly unchanged.
+Skeeter is renamed to Cutter. Otherwise it is mostly unchanged. However, the rest of sea has changed around it and Skeeter is potentially quite good now.
 
 ### Raider
 Hunter is now a torpedo-boat raider; it is much cheaper, smaller and faster, but is individually weaker in combat and no longer has area-of-effect.
@@ -65,3 +65,13 @@ Sonar range increased.
 
 ### Sonar Station
 Heavily owled. Don't build it. It will be removed later.
+
+## Future Plans
+
+* bug fixes
+* Implement a new unit with non-standard mechanics (ideally something which could only be done in a shipfac) and sea-to-land capability for the missing slot in Shipyard. Possibly a light-weight carrier.
+* Fiddle with Surfboard in some way. Straight-up giving it hovercraft pathing with no other changes makes me nervous, a Warrior moving at 100 elmo/s sounds potentially busted.
+* Fiddle with Claymore to make it less ridiculous; this is likely to impact land-based combat though so it's not entirely within my domain to make changes here.
+* Find an interesting implementation of Reef and Leviathan. Warlord might want some numbers tweaks but its fundamental design seems fine. 
+* Ultimatum/Eraser/Aspis might eventually lose water pathing. No clear answer to that yet.
+* More design and balance testing, especially in teams games since water comes up more often in that context.
