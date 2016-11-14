@@ -74,4 +74,5 @@ Heavily owled. Don't build it. It will be removed later.
 * Fiddle with Claymore to make it less ridiculous; this is likely to impact land-based combat though so it's not entirely within my domain to make changes here.
 * Find an interesting implementation of Reef and Leviathan. Warlord might want some numbers tweaks but its fundamental design seems fine. 
 * Ultimatum/Eraser/Aspis might eventually lose water pathing. No clear answer to that yet.
+* Contemplate changes to Amph and Hover's behaviour in/on water. However, there doesn't seem to be anything that obviously needs fixing in the wake of the sonar change.
 * More design and balance testing, especially in teams games since water comes up more often in that context.
