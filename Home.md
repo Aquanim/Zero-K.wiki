@@ -72,7 +72,7 @@ Heavily owled. Don't build it. It will be removed later.
 * Implement a new unit with non-standard mechanics (ideally something which could only be done in a shipfac) and sea-to-land capability for the missing slot in Shipyard. Possibly a light-weight carrier.
 * Fiddle with Surfboard in some way. Straight-up giving it hovercraft pathing with no other changes makes me nervous, a Warrior moving at 100 elmo/s sounds potentially busted.
 * Fiddle with Claymore to make it less ridiculous; this is likely to impact land-based combat though so it's not entirely within my domain to make changes here.
-* Find an interesting implementation of Reef and Leviathan. Warlord might want some numbers tweaks but its fundamental design seems fine. 
+* Find an interesting implementation of Reef and Leviathan. Warlord might want some numbers tweaks but its fundamental design seems fine. Leviathan may appropriate some of the role previously held by Serpent.
 * Ultimatum/Eraser/Aspis might eventually lose water pathing. No clear answer to that yet.
 * Contemplate changes to Amph and Hover's behaviour in/on water. However, there doesn't seem to be anything that obviously needs fixing in the wake of the sonar change.
 * More design and balance testing, especially in teams games since water comes up more often in that context.
