@@ -38,7 +38,7 @@ Enforcer is renamed to Siren; its weight has been _significantly_ reduced, and i
 Warden (a new unit based on the Daimyo model) has a sonic gun with some area-of-effect which is effective against lighter-weight surface and underwater targets. It also has a mini-Impaler missile for attacking statics. It is quite slow.
 
 ### Artillery
-Crusader is renamed to Cavalier; it is more expensive, more resilient, has slightly improved range and fires a little more often. It no longer has a depth charge sidearm (although it still appears on the model).
+Crusader is renamed to Cavalier; it is more expensive, more resilient, has slightly improved range and fires a little more often. It no longer has a depth charge sidearm (although it still appears on the model for now).
 
 ### Anti-Air
 Shredder is renamed to Zephyr but otherwise mostly unchanged.
