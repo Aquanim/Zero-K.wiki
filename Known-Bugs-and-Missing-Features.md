@@ -1,0 +1,2 @@
+* Overkill prevention is not enabled for Missile Frigate (Siren) yet, pending the conversion of a stupid dumb Bos unit script to amazing awesome Lua.
+* Overkill prevention for the Picket Ship (Cutter) is based solely on its normal damage rather than disarm. This is to prevent poor behaviour when no other undisarmed targets are within range.
