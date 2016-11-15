@@ -32,7 +32,7 @@ Snake is renamed to Seawolf; it fills the same role as before, with a few number
 Serpent has been removed.
 
 ### Skirmisher
-Enforcer is renamed to Siren; its weight has been _significantly_ reduced, and it now functions more like a standard skirmisher. It fires weak guided missiles from medium range (in particular it outranges Urchin and Scalpel, but not Defender or Stinger).
+Enforcer is renamed to Siren; its weight has been _significantly_ reduced, and it now functions more like a standard skirmisher. It fires weak guided missiles from medium range (in particular it outranges Urchin, Scalpel, Defender and Stinger).
 
 ### Riot / Assault
 Warden (a new unit based on the Daimyo model) has a sonic gun with some area-of-effect which is effective against lighter-weight surface and underwater targets. It also has a mini-Impaler missile for attacking statics. It is quite slow.
