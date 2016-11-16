@@ -9,7 +9,7 @@
 * Other units and structures do not (or should not) have sonar. Notably this includes Gauss, Aspis and Eraser.
 * Sonar Station has been owled and will later be removed.
 
-In principle, being underwater is a lot like radar jamming, except that you are also invisible to non-Urchin structures.
+In principle, being underwater is a lot like radar jamming, except that you are also invisible to non-Urchin structures and most fliers.
 
 ## Ship Factory
 
