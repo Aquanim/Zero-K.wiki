@@ -33,7 +33,7 @@ Hunter is now a torpedo-boat raider; it is much cheaper, smaller and faster, but
 Typhoon is renamed to [Corsair](https://en.wikipedia.org/wiki/Corsair); it is a little cheaper and faster, and armed with shotguns instead of machineguns. However its toughness has been reduced.
 
 ### Submarine
-Snake is renamed to Seawolf; it fills the same role as before, with a few numbers tweaks.
+Snake is renamed to [Seawolf](https://en.wikipedia.org/wiki/Wolfpack_Seewolf); it fills the same role as before, with a few numbers tweaks.
 
 Serpent has been removed.
 
@@ -41,7 +41,7 @@ Serpent has been removed.
 Enforcer is renamed to [Mistral](https://en.wikipedia.org/wiki/Mistral_(wind)); its weight has been _significantly_ reduced, and it now functions more like a standard skirmisher. It fires weak guided missiles from long range (in particular it outranges Urchin, Scalpel, Defender and Stinger).
 
 ### Riot / Assault
-Siren (a new unit based on the Daimyo model) has a sonic gun with some area-of-effect which is effective against lighter-weight surface and underwater targets. It also has a mini-Impaler missile for attacking statics. It is quite slow.
+[Siren](https://en.wikipedia.org/wiki/Siren_(mythology)) (a new unit based on the Daimyo model) has a sonic gun with some area-of-effect which is effective against lighter-weight surface and underwater targets. It also has a mini-Impaler missile for attacking statics. It is quite slow.
 
 ### Artillery
 Crusader is renamed to [Ronin](https://en.wikipedia.org/wiki/R%C5%8Dnin); it is more expensive, more resilient, has slightly improved range and fires a little more often. It no longer has a depth charge sidearm (although it still appears on the model for now).
@@ -55,7 +55,7 @@ Surfboard is mostly unchanged (for now).
 ## Other Unit Changes
 
 ### Sea Striders
-The Battleship (renamed to Shogun) is likely to stay in roughly its present role.
+The Battleship (renamed to [Shogun](https://en.wikipedia.org/wiki/Shogun)) is likely to stay in roughly its present role.
 Carrier and Missile Sub are presently disabled pending a nebulous rework.
 
 ### Amphibious Factory
