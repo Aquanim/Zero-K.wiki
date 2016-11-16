@@ -85,5 +85,5 @@ Heavily owled. Don't build it. It will be removed later.
 * More design and balance testing, especially in teams games since water comes up more often in that context.
 
 ## Suggested Maps
-BellicoseIslands_ZK-v01
-Titan Duel with !setoptions waterlevel=210
+*BellicoseIslands_ZK-v01
+*Titan Duel with !setoptions waterlevel=210
