@@ -13,7 +13,7 @@ In principle, being underwater is a lot like radar jamming, except that you are 
 
 The analogy between Radar and Sonar, in terms of gameplay, is much less strong than before; Sonar does not allow you to see threats before they are close.
 
-The underwater combat Amphibious Bots are less relevant to a straight-up fight in the water when ships are involved due to the Destroyer's sonic gun. However, they can abuse their invisibility to radar to make attacks against land or sea targets without warning.
+The underwater combat Amphibious Bots (Duck and Scallop) are less relevant to a straight-up fight in the water when ships are involved due to the Destroyer's sonic gun. However, they can abuse their invisibility to radar to make attacks against land or sea targets without warning.
 
 Hovercraft's effects on a water battle are similar to main ZK. Penetrator and Halberd are good units.
 
