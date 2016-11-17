@@ -3,7 +3,7 @@
 ## Sonar
 
 * All units produced by the Ship, Amphibious and Hovercraft factories, and the ship Striders, have sonar equal to their vision range. (If you find one where that isn't the case, it's a bug. I will certainly have missed _something_.)
-* Urchin has sonar equal to their vision range.
+* Urchin has sonar equal to its vision range.
 * Vulture has sonar equal to its jamming radius (700).
 * Commanders have 300 sonar and 500 sight range. This is likely to get fixed for consistency's sake later.
 * Other units and structures do not (or should not) have sonar. Notably this includes Gauss, Aspis, Eraser, Ultimatum and Detriment.
