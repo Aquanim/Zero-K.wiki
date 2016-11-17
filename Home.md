@@ -84,7 +84,7 @@ Heavily owled. Don't build it. It will be removed later.
 ## Future Plans
 
 * bug fixes
-* Implement a new unit with non-standard mechanics (ideally something which could only be done in a shipfac) and sea-to-land capability for the missing slot in Shipyard. Possibly a light-weight carrier.
+* Implement a new unit with non-standard mechanics (ideally something which could only be done in a shipfac) and sea-to-land capability for the missing slot in Shipyard. Possibly a light-weight carrier. However a good implementation of this is likely to require the drone mechanic to be substantially refurbished, which is outside of my area of competency at present.
 * Possibly alter Surfboard. I think it does have a role here as a transport for Eraser and Ultimatum at the least.
 * Fiddle with Claymore to make it less ridiculous; this is likely to impact land-based combat though so it's not entirely within my domain to make changes here.
 * Consider other changes or additions to Hoverfac and Amphfac in general. These factories do have a below-average number of units so they have range for expansion; however any changes will have to be carefully considered in the light of the land metagame as well.
