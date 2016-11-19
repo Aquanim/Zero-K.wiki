@@ -7,7 +7,7 @@
 * Commanders have sonar equal to their vision radius.
 * Vulture has sonar equal to its jamming radius (700).
 * Other units and structures do not (or should not) have sonar. Notably this includes Gauss, Aspis, Eraser, Ultimatum and Detriment.
-* Sonar Station has been owled and will later be removed.
+* Sonar Station has been removed.
 
 Note that Sonar is (still) incapable of seeing a unit unless it is entirely underwater.
 
@@ -79,7 +79,7 @@ Range has been reduced a little.
 Sonar removed.
 
 ### Sonar Station
-Heavily owled. Don't build it. It will be removed later.
+Removed.
 
 ## Future Plans
 
