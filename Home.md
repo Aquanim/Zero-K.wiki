@@ -21,7 +21,7 @@ Hovercraft's effects on a water battle are similar to main ZK. Penetrator and Ha
 
 ## Cloak
 
-Units which are entirely underwater cannot cloak.
+Units which are entirely underwater cannot cloak. (This change is also in master but you might not have noticed.)
 
 ## Ship Factory
 
