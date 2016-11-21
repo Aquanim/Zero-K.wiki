@@ -34,7 +34,7 @@ Mariner is mostly unchanged.
 Skeeter is renamed to [Cutter](https://en.wikipedia.org/wiki/Cutter_(boat)). It's been buffed a bit and has enough range to destroy any mex on land which Mariner can build on.
 
 ### Raider
-Hunter is now a torpedo-boat raider; it is much cheaper, smaller and faster, but is individually weaker in combat and no longer has area-of-effect.
+Hunter is now a torpedo-boat raider; it is much cheaper, smaller and faster, but is individually weaker in combat and no longer has a large area-of-effect.
 
 ### Heavy Raider (quasi-riot)
 Typhoon is renamed to [Corsair](https://en.wikipedia.org/wiki/Corsair); it is a little cheaper and faster, and armed with shotguns instead of machineguns. However its toughness has been reduced.
@@ -51,7 +51,7 @@ Enforcer is renamed to [Mistral](https://en.wikipedia.org/wiki/Mistral_(wind)); 
 [Siren](https://en.wikipedia.org/wiki/Siren_(mythology)) (a new unit based on the Daimyo model) has a sonic gun with some area-of-effect which is effective against lighter-weight surface and underwater targets. It also has a mini-Impaler missile for attacking statics. It is quite slow.
 
 ### Artillery
-Crusader is renamed to [Ronin](https://en.wikipedia.org/wiki/R%C5%8Dnin); it is more expensive, more resilient, has slightly improved range and fires a little more often. It no longer has a depth charge sidearm (although it still appears on the model for now).
+Crusader is renamed to [Ronin](https://en.wikipedia.org/wiki/R%C5%8Dnin); it is more expensive, more resilient, has slightly improved range and has more area-of-effect. It no longer has a depth charge sidearm.
 
 ### Anti-Air
 Shredder is renamed to [Zephyr](https://en.wikipedia.org/wiki/Zephyr) but otherwise mostly unchanged.
@@ -73,7 +73,7 @@ Sonar on all units; otherwise no changes yet.
 Sonar on all units; otherwise no changes yet.
 
 ### Urchin
-Range has been reduced a little.
+Range has been reduced a little. HP very slightly increased.
 
 ### Ultimatum and Detriment
 Sonar removed.
