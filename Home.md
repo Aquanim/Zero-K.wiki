@@ -94,5 +94,7 @@ Removed.
 
 ## Suggested Maps
 
+* IncultaV2wetV3
 * BellicoseIslands_ZK-v01
 * Titan Duel with !setoptions waterlevel=210
+* DunePatrol wip v03 with !setoptions waterlevel=130
